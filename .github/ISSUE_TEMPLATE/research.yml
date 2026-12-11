@@ -1,0 +1,30 @@
+name: DSP research / Pesquisa DSP
+description: Propose an effect, optimization, reproducible experiment or SDK improvement.
+title: "[Research] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal / Objetivo
+      description: Describe the musical or technical benefit.
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: Proposed design / Abordagem
+      description: Include algorithm, estimated RAM, worst-case work per block, expected latency and known limitations.
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation plan / Plano de testes
+      description: Identify reproducible inputs, golden outputs, regression checks and hardware risks.
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Provenance and references / Procedência e referências
+      description: Identify authorship, dependencies and their licenses. Do not attach unauthorized third-party code or images.
