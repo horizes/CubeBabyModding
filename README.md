@@ -2,6 +2,8 @@
 
 **Independent research in embedded audio DSP and programmable guitar effects**
 
+Cuvave Cube Baby guitar pedal modding, custom firmware research, DSP effects and reverse engineering — an unofficial community project for the MB V09 revision B board.
+
 [Português](#português) · [Hardware research](docs/hardware.md) · [Modification guide](docs/modding.md) · [Obtaining compatible firmware](docs/downloads.md) · [Development history](CHANGELOG.md) · [SDK roadmap](docs/sdk.md) · [Validation](docs/validation.md)
 
 ## Get started
@@ -34,8 +36,14 @@ O Freeze global é acionado segurando B, aguarda áudio válido e sustenta uma t
 
 Consulte o [guia de obtenção e recuperação](docs/downloads.md) antes de qualquer modificação. O patch exige a versão intermediária customizada exata e não funciona diretamente com firmware de fábrica.
 
+## Cuvave Cube Baby modding / Modificação da Cuvave Cube Baby
+
+Looking for a Cuvave Cube Baby firmware mod, custom firmware, new guitar effects, reverse engineering notes, or a preset editor? This repository documents our research on the Guitar MB V09 revision B hardware, including spectral freeze, reverse delay, bitcrusher, tremolo and reverb. Start with the [modification guide](docs/modding.md) and [firmware compatibility guide](docs/downloads.md).
+
+Para quem pesquisa como modificar a Cuvave Cube Baby, firmware modificado, firmware customizado, novos efeitos, engenharia reversa, editor de presets ou atualização de firmware da pedaleira: este projeto reúne documentação, ferramentas de pesquisa e um patch incremental. Ele não fornece um instalador direto a partir do firmware original. A compatibilidade é restrita à revisão B identificada acima.
+
 ## Independence and safety
 
-This is an unofficial research project, not affiliated with, endorsed by or sponsored by any hardware manufacturer. No complete proprietary firmware images are hosted by this project. Obtain compatible firmware through legitimate sources. Back up presets and establish recovery before modifying a device. Incorrect firmware can render hardware unusable.
+This is an unofficial research project, not affiliated with, endorsed by or sponsored by any hardware manufacturer. Third-party product names are used solely to identify the research target and compatibility; they are not part of the project brand. No complete proprietary firmware images are hosted by this project. Obtain compatible firmware through legitimate sources. Back up presets and establish recovery before modifying a device. Incorrect firmware can render hardware unusable.
 
 Public visibility does not establish a license. See [NOTICE.md](NOTICE.md) and [CONTRIBUTING.md](CONTRIBUTING.md). The proposed independent project name is provisional, not a registered mark or a claim of clearance.
