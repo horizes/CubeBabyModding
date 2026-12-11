@@ -14,6 +14,9 @@ The current research target is a guitar effects device with board identifier **M
 - [12 shoegaze presets](presets/)
 - [Patcher tests](tests/)
 - [Publication policy and third-party notices](NOTICE.md)
+- [v3.5.18 research milestone notes](docs/release-v3.5.18.md)
+- [Community and repository setup](docs/repository-setup.md)
+- [Contribute a bug report, experiment or patch](CONTRIBUTING.md)
 
 Download the repository using Code → Download ZIP. Run `python -m unittest discover -s tests` from the extracted repository root. The full editor, SDK and stock-to-custom patch chain are not yet published.
 
