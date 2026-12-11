@@ -1,6 +1,6 @@
 # Hardware and firmware map / Mapa de hardware
 
-Scope: Cube Baby Guitar MB V09 revision B only. Addresses below are reverse-engineered observations from the v3.5.18 package, not vendor specifications.
+Scope: Guitar effects hardware, MB V09 revision B only. Addresses below are reverse-engineered observations from the v3.5.18 package, not vendor specifications.
 
 | Address / region | Purpose |
 |---|---|
