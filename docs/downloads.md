@@ -1,31 +1,33 @@
-# Getting firmware / Como obter o firmware
+# Obtaining compatible firmware / Como obter o firmware
 
-**Read before flashing. Only Cube Baby Guitar MB V09 revision B is in scope.**
+**Target: Guitar MB V09 revision B only. Read before modifying a device.**
 
-## Official download sources
+## Finding factory firmware online
 
-- [M-VAVE download center](https://www.m-vave.com/download)
-- [Cuvave download center](https://www.cuvave.com/appdownload)
-- [Official Cube Baby product page](https://www.cuvave.com/product?id=cube-baby)
+Check the exact device identification printed on your unit, original packaging, manual or purchase documentation. Use that model to locate the manufacturer's official support/download center on the internet. Search using the exact model together with the terms "official firmware download", "firmware recovery" and "MB V09 revision B". Prefer the official domain over unverified mirrors; if the historical image is unavailable, contact the manufacturer's support for the correct recovery image and updater.
 
-Look for Cube Baby Guitar, CubeSuite and the update tool appropriate for the model. If the correct historical firmware is unavailable, contact the manufacturer for a revision-B recovery image and instructions. Do not substitute AC, Bass, revision A or a similarly named file. We have not verified a currently downloadable factory image for this exact board revision. An official factory image is **not** the input to the incremental patch.
+Confirm the board revision, file provenance, model and recovery instructions. Do not substitute images for revision A or other instruments or hardware variants. A filename alone is not evidence of compatibility. We have not confirmed an available factory image for this exact board revision. No external download is endorsed by this project.
 
-## Incremental update v3.5.17 -> v3.5.18
+## Incremental update v3.5.17 → v3.5.18
 
-Obtain the exact intermediate custom v3.5.17 image from your own existing project backup. It is not supplied by the manufacturer and is not hosted here. This repository does not yet provide the stock-to-custom chain.
+Use the exact intermediate custom v3.5.17 image from your own legitimate project backup. It is not a factory image and is not hosted here. The full stock-to-custom patch chain remains unpublished.
 
-Install Python 3, download [patch_v3518.py](../tools/patch_v3518.py), then run:
+Install Python 3 and download [patch_v3518.py](../tools/patch_v3518.py):
 
     python patch_v3518.py input_v3517.up output_v3518.up
 
-The script requires the exact SHA-256 and all five CRCs, refuses wrong input and refuses to overwrite an existing output. It does not connect to the pedal or flash anything. The generated file must match SHA-256 928d13cb1961c04006809ab06f6af8cf114f7234b255e95f53148c662fe2a103.
+Input SHA-256:
 
-Input SHA-256: 8eb1711459121af7542bb26086a75000124540fe54736c2e01d5dc827c06a309.
+    8eb1711459121af7542bb26086a75000124540fe54736c2e01d5dc827c06a309
 
-Both hashes and byte-for-byte output were verified using the archived project images. A wrong base was rejected without creating an output.
+Expected output SHA-256:
+
+    928d13cb1961c04006809ab06f6af8cf114f7234b255e95f53148c662fe2a103
+
+The patcher checks the exact input hash, size and five CRCs, refuses wrong inputs and existing output files, and verifies the output hash. It does not connect to or flash the device. The archived project reported byte-for-byte equivalence with the reference output; see [validation](validation.md).
 
 ## Português
 
-Baixe os programas e o firmware de recuperação no site oficial. Confirme o modelo Guitar e a revisão da placa antes de gravar. A versão original de fábrica **não é compatível diretamente** com nosso patch incremental. O patch exige o arquivo customizado v3.5.17 exato, gera localmente a v3.5.18 e confere os hashes e CRCs. Não é um instalador automático nem recupera um dispositivo travado. Faça backup dos presets e confirme a recuperação antes de usar qualquer firmware modificado.
+Localize o site oficial de suporte pelo modelo indicado no aparelho, embalagem ou manual. Pesquise o modelo exato com "firmware download", "firmware recovery" e "MB V09 revision B". Se não localizar a imagem correta, solicite ao suporte a versão de recuperação e o atualizador compatíveis. Não instale arquivos de revisões diferentes ou de procedência desconhecida.
 
-A cadeia completa de patches desde a versão de fábrica ainda não foi publicada. Não redistribuímos os arquivos .up do fabricante ou derivados integrais enquanto a autorização estiver pendente.
+O patch exige a v3.5.17 customizada exata. Não funciona diretamente sobre firmware de fábrica. Faça backup e confirme a recuperação antes de modificar o equipamento. Nenhuma imagem integral de terceiros é distribuída por este projeto.
