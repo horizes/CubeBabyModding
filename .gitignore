@@ -1,0 +1,10 @@
+*.up
+*.elf
+*.o
+*.bin
+*.map
+*.su
+__pycache__/
+*.pyc
+build/
+private/
