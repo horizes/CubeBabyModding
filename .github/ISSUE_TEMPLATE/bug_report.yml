@@ -1,0 +1,56 @@
+name: Bug report / Relato de erro
+description: Report a reproducible problem with an existing tool or effect.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not attach proprietary firmware, private data or credentials. Confirm your recovery procedure before testing."
+  - type: input
+    id: version
+    attributes:
+      label: Project version / Versão
+      placeholder: v3.5.18
+    validations:
+      required: true
+  - type: input
+    id: board
+    attributes:
+      label: Board identifier and revision / Placa e revisão
+      placeholder: MB V09 revision B
+    validations:
+      required: true
+  - type: input
+    id: hash
+    attributes:
+      label: Firmware SHA-256 (if applicable)
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce / Passos para reproduzir
+      description: Include preset, active effects, timing and whether the issue occurs during capture, first synthesis or steady playback.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Expected and actual behavior / Comportamento esperado e observado
+    validations:
+      required: true
+  - type: dropdown
+    id: recovery
+    attributes:
+      label: Recovery status / Recuperação
+      options:
+        - Not applicable
+        - Recovery tested successfully
+        - Recovery not tested
+        - Unable to recover
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Publication safety
+      options:
+        - label: I have not attached proprietary firmware, credentials or private information.
+          required: true
